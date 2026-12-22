@@ -1,0 +1,21 @@
+scalar Date
+
+type Query {
+country(countryCode: String!): Country!
+countries(page:Int, size:Int): CountryConnection
+}
+
+type Mutation {
+addCountry(input: CountryInput!): Country!
+}
+
+type Country {
+id: ID!
+name: String!
+countryCode: String!
+}
+
+input CountryInput {
+name: String!
+countryCode: String!
+}

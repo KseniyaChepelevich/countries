@@ -1,6 +1,9 @@
 spring:
   application:
     name: countries
+  graphql:
+    graphiql:
+      enabled: true
   datasource:
     url: 'jdbc:mysql://localhost:3306/countries?createDatabaseIfNotExist=true'
     hikari:
